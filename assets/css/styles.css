@@ -422,5 +422,7 @@ p { margin: 0 0 1em; }
 .fb-name { font-family: var(--font-head); font-weight: 800; font-size: 1.2rem; color: var(--ink); }
 .fb-handle { color: var(--muted); font-size: .95rem; }
 .fb-card .btn svg { width: 18px; height: 18px; }
+.fb-card .btn { width: 100%; max-width: 300px; justify-content: center; }
+.footer-social { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; }
 .footer-social a { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; }
 .footer-social svg { width: 18px; height: 18px; }
