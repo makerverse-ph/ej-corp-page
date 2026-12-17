@@ -363,6 +363,10 @@ p { margin: 0 0 1em; }
 .mission { background: var(--green-900); color: #d7e8dc; border-radius: calc(var(--radius) + 6px); padding: clamp(2rem, 5vw, 3.5rem); position: relative; overflow: hidden; }
 .mission h2 { color: var(--white); }
 .mission blockquote { margin: 0; font-size: clamp(1.15rem, 1vw + .9rem, 1.45rem); line-height: 1.55; color: #eef7f0; font-family: var(--font-head); font-weight: 500; }
+.mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.75rem, 4vw, 3.5rem); position: relative; }
+@media (max-width: 760px) { .mission-grid { grid-template-columns: 1fr; } }
+.mission-grid > div + div { border-left: 1px solid rgb(255 255 255 / .14); padding-left: clamp(1.75rem, 4vw, 3.5rem); }
+@media (max-width: 760px) { .mission-grid > div + div { border-left: 0; padding-left: 0; border-top: 1px solid rgb(255 255 255 / .14); padding-top: 1.75rem; } }
 .mission::before { content: "\201C"; position: absolute; right: 1.5rem; top: -2.5rem; font-size: 14rem; line-height: 1; color: rgb(255 255 255 / .06); font-family: Georgia, serif; }
 
 /* Footer */
