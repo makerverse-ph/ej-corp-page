@@ -1,0 +1,1162 @@
+{
+  "provinces": [
+    "Zamboanga del Norte",
+    "Zamboanga Sibugay",
+    "Zamboanga del Sur",
+    "Misamis Occidental",
+    "Lanao del Norte",
+    "Misamis Oriental",
+    "Bukidnon",
+    "Davao del Norte",
+    "Davao del Sur",
+    "Davao Occidental",
+    "Cotabato",
+    "South Cotabato"
+  ],
+  "locations": [
+    {
+      "id": "head-office",
+      "name": "Head Office",
+      "type": "head-office",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "2F, Gomez Street, Barangay Barra, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "0659081461",
+        "09985542594"
+      ],
+      "email": "hq@ejagrivet.com",
+      "note": "2nd floor of the Flagship Store building",
+      "pin": "https://maps.app.goo.gl/582hP7ZdPYSE3AmQ6",
+      "lat": 8.5891361,
+      "lng": 123.3410084
+    },
+    {
+      "id": "quezon-lim-bldg",
+      "name": "Quezon Lim Bldg.",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "Quezon Avenue, Barangay Barra, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09639256434"
+      ],
+      "pin": "https://maps.app.goo.gl/Le32nJUpxYZYmA16A",
+      "lat": 8.5885835,
+      "lng": 123.3406713
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "type": "branch",
+      "locality": "Aurora",
+      "province": "Zamboanga del Sur",
+      "address": "Purok Dahlia, Poblacion, Aurora, Zamboanga del Sur",
+      "phones": [
+        "09534551815"
+      ],
+      "pin": "https://maps.app.goo.gl/KtBy2FbTBzsmAdcA9",
+      "lat": 7.9495058,
+      "lng": 123.5820917
+    },
+    {
+      "id": "buug",
+      "name": "Buug",
+      "type": "branch",
+      "locality": "Buug",
+      "province": "Zamboanga Sibugay",
+      "address": "Poblacion, Buug, Zamboanga Sibugay",
+      "phones": [
+        "09652655088"
+      ]
+    },
+    {
+      "id": "calamba-solinog",
+      "name": "Calamba Solinog",
+      "type": "branch",
+      "locality": "Calamba",
+      "province": "Misamis Occidental",
+      "address": "Yamota Street, Purok 1, Barangay Solinog, Calamba, Misamis Occidental",
+      "phones": [
+        "09301037057"
+      ],
+      "pin": "https://maps.app.goo.gl/v34FpGoB8kqhWycv5",
+      "lat": 8.5569153,
+      "lng": 123.6444792
+    },
+    {
+      "id": "dapitan",
+      "name": "Dapitan",
+      "type": "branch",
+      "locality": "Dapitan City",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Bagting, Dapitan City, Zamboanga del Norte",
+      "phones": [
+        "09815837173"
+      ],
+      "pin": "https://maps.app.goo.gl/kNEmCeMLrPU4Rjqu8",
+      "lat": 8.6601803,
+      "lng": 123.4226042
+    },
+    {
+      "id": "ej-2",
+      "name": "EJ 2",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "Barra Market, Barangay Barra, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09353010976"
+      ]
+    },
+    {
+      "id": "galas-1",
+      "name": "Galas 1",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway, Barangay Galas, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09653547088"
+      ],
+      "pin": "https://maps.app.goo.gl/FE6FUoLFAe1FWuyz8",
+      "lat": 8.5588065,
+      "lng": 123.3359342
+    },
+    {
+      "id": "galas-2",
+      "name": "Galas 2",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway, Barangay Galas, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09364602215"
+      ],
+      "pin": "https://maps.app.goo.gl/pT5AcUDu1yKsi6Jc8",
+      "lat": 8.5592515,
+      "lng": 123.3357811
+    },
+    {
+      "id": "gutalac",
+      "name": "Gutalac",
+      "type": "branch",
+      "locality": "Gutalac",
+      "province": "Zamboanga del Norte",
+      "address": "Purok 4, Barangay Salvador, Gutalac, Zamboanga del Norte",
+      "phones": [
+        "09055834083"
+      ]
+    },
+    {
+      "id": "imelda",
+      "name": "Imelda",
+      "type": "branch",
+      "locality": "Imelda",
+      "province": "Zamboanga Sibugay",
+      "address": "Purok Santa Fe, Poblacion, Imelda, Zamboanga Sibugay",
+      "phones": [
+        "09678025085"
+      ]
+    },
+    {
+      "id": "ipil-1",
+      "name": "Ipil 1",
+      "type": "branch",
+      "locality": "Ipil",
+      "province": "Zamboanga Sibugay",
+      "address": "Public Market, Barangay Don Andres, Ipil, Zamboanga Sibugay",
+      "phones": [
+        "09127230611"
+      ]
+    },
+    {
+      "id": "ipil-2",
+      "name": "Ipil 2",
+      "type": "branch",
+      "locality": "Ipil",
+      "province": "Zamboanga Sibugay",
+      "address": "Villafuerte Building, Purok Orchids, Poblacion, Ipil, Zamboanga Sibugay",
+      "phones": [
+        "09851911835"
+      ],
+      "pin": "https://maps.app.goo.gl/mAkBw2QfxDhUhsug6",
+      "lat": 7.7824996,
+      "lng": 122.5861391
+    },
+    {
+      "id": "isis-polanco",
+      "name": "Isis Polanco",
+      "type": "branch",
+      "locality": "Polanco",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Isis, Polanco, Zamboanga del Norte",
+      "phones": [
+        "09652000230"
+      ]
+    },
+    {
+      "id": "jimenez",
+      "name": "Jimenez",
+      "type": "branch",
+      "locality": "Jimenez",
+      "province": "Misamis Occidental",
+      "address": "Purok 6, Barangay Tabo-o, Jimenez, Misamis Occidental",
+      "phones": [
+        "09817128438"
+      ],
+      "pin": "https://maps.app.goo.gl/zVEJkSX6S6mEKGYu8",
+      "lat": 8.3278086,
+      "lng": 123.8585176
+    },
+    {
+      "id": "jose-dalman",
+      "name": "Jose Dalman",
+      "type": "branch",
+      "locality": "Jose Dalman",
+      "province": "Zamboanga del Norte",
+      "address": "Clark 2, Poblacion (Ponot), Jose Dalman, Zamboanga del Norte",
+      "phones": [
+        "09168456516"
+      ],
+      "pin": "https://maps.app.goo.gl/JQ7mcA7gehTCBi1u9",
+      "lat": 8.4416272,
+      "lng": 123.0200536
+    },
+    {
+      "id": "kabasalan",
+      "name": "Kabasalan",
+      "type": "branch",
+      "locality": "Kabasalan",
+      "province": "Zamboanga Sibugay",
+      "address": "Poblacion, Kabasalan, Zamboanga Sibugay",
+      "phones": [
+        "09269106397"
+      ],
+      "pin": "https://maps.app.goo.gl/mcnLS1bMDWHsPcmNA",
+      "lat": 7.7961253,
+      "lng": 122.7637482
+    },
+    {
+      "id": "katipunan",
+      "name": "Katipunan",
+      "type": "branch",
+      "locality": "Katipunan",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Uno, Katipunan, Zamboanga del Norte",
+      "phones": [
+        "09364654950"
+      ],
+      "pin": "https://maps.app.goo.gl/iv1No6LVVbfzRYoR8",
+      "lat": 8.5101067,
+      "lng": 123.2833925
+    },
+    {
+      "id": "labason",
+      "name": "Labason",
+      "type": "branch",
+      "locality": "Labason",
+      "province": "Zamboanga del Norte",
+      "address": "Calabia Street, Barangay Antonino (Poblacion), Labason, Zamboanga del Norte",
+      "phones": [
+        "09558395545"
+      ],
+      "pin": "https://maps.app.goo.gl/sZ4dDcdWbTUjTLun6",
+      "lat": 8.063944,
+      "lng": 122.5187665
+    },
+    {
+      "id": "leon-b-postigo",
+      "name": "Leon B. Postigo",
+      "type": "branch",
+      "locality": "Leon B. Postigo",
+      "province": "Zamboanga del Norte",
+      "address": "Sector 2, Poblacion, Leon B. Postigo, Zamboanga del Norte",
+      "phones": [
+        "09169300651"
+      ],
+      "pin": "https://maps.app.goo.gl/8UFG9q3wzrqeDSGTA",
+      "lat": 8.1540859,
+      "lng": 122.9266603
+    },
+    {
+      "id": "liloy-baybay",
+      "name": "Liloy Baybay",
+      "type": "branch",
+      "locality": "Liloy",
+      "province": "Zamboanga del Norte",
+      "address": "Purok Marcos, Baybay (Poblacion), Liloy, Zamboanga del Norte",
+      "phones": [
+        "09755470848"
+      ],
+      "pin": "https://maps.app.goo.gl/cV5YqyfTMTCLefKW8",
+      "lat": 8.1199378,
+      "lng": 122.679809
+    },
+    {
+      "id": "liloy-fatima",
+      "name": "Liloy Fatima",
+      "type": "branch",
+      "locality": "Liloy",
+      "province": "Zamboanga del Norte",
+      "address": "Purok 3, Barangay Fatima, Liloy, Zamboanga del Norte",
+      "phones": [
+        "09548221164"
+      ],
+      "pin": "https://maps.app.goo.gl/G9SmJEPS8Uu4LVm9A",
+      "lat": 8.1177157,
+      "lng": 122.6659633
+    },
+    {
+      "id": "manukan",
+      "name": "Manukan",
+      "type": "branch",
+      "locality": "Manukan",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway corner Bangahan Road, Poblacion, Manukan, Zamboanga del Norte",
+      "phones": [
+        "09635587166",
+        "09367535068"
+      ],
+      "pin": "https://maps.app.goo.gl/LgAzYPeVaFEfVyYK9",
+      "lat": 8.5153851,
+      "lng": 123.0952992
+    },
+    {
+      "id": "mapang",
+      "name": "Mapang",
+      "type": "branch",
+      "locality": "Rizal",
+      "province": "Zamboanga del Norte",
+      "address": "Public Market, Barangay North Mapang, Rizal, Zamboanga del Norte",
+      "phones": [
+        "09367339432"
+      ]
+    },
+    {
+      "id": "midsalip",
+      "name": "Midsalip",
+      "type": "branch",
+      "locality": "Midsalip",
+      "province": "Zamboanga del Sur",
+      "address": "Purok 5, Poblacion B, Midsalip, Zamboanga del Sur",
+      "phones": [
+        "09562045023"
+      ]
+    },
+    {
+      "id": "molave-1",
+      "name": "Molave 1",
+      "type": "branch",
+      "locality": "Molave",
+      "province": "Zamboanga del Sur",
+      "address": "Armando Realty Building / Corp. Building, Capistrano Street, Barangay Maloloy-on, Molave, Zamboanga del Sur",
+      "phones": [
+        "09814322128"
+      ],
+      "pin": "https://maps.app.goo.gl/7Rd7kAUKwq6oecCp8",
+      "lat": 8.0974888,
+      "lng": 123.4883079
+    },
+    {
+      "id": "molave-2",
+      "name": "Molave 2",
+      "type": "branch",
+      "locality": "Molave",
+      "province": "Zamboanga del Sur",
+      "address": "Quezon Street, Barangay Madasigon, Molave, Zamboanga del Sur",
+      "phones": [
+        "09483412757"
+      ],
+      "pin": "https://maps.app.goo.gl/TTubmn8p2s7eSwNS9",
+      "lat": 8.0892836,
+      "lng": 123.4875537
+    },
+    {
+      "id": "obay-polanco",
+      "name": "Obay Polanco",
+      "type": "branch",
+      "locality": "Polanco",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Obay, Polanco, Zamboanga del Norte",
+      "phones": [
+        "09652783414"
+      ],
+      "pin": "https://maps.app.goo.gl/zL55jtMVJxRdZ1Hd8",
+      "lat": 8.5471225,
+      "lng": 123.3629056
+    },
+    {
+      "id": "olingan",
+      "name": "Olingan",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway, Barangay Olingan, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09751353838"
+      ],
+      "pin": "https://maps.app.goo.gl/fS3LFXXb7VShU4Hk7",
+      "lat": 8.5301018,
+      "lng": 123.3169036
+    },
+    {
+      "id": "oroquieta-1",
+      "name": "Oroquieta 1",
+      "type": "branch",
+      "locality": "Oroquieta City",
+      "province": "Misamis Occidental",
+      "address": "Quijano–Enerio Street, Purok 1, Poblacion, Oroquieta City, Misamis Occidental",
+      "phones": [
+        "09770527128"
+      ]
+    },
+    {
+      "id": "oroquieta-2",
+      "name": "Oroquieta 2",
+      "type": "branch",
+      "locality": "Oroquieta City",
+      "province": "Misamis Occidental",
+      "address": "Guano–Sofia Building, Rizal Street, Barangay Canubay, Oroquieta City, Misamis Occidental",
+      "phones": [
+        "09488360521"
+      ],
+      "pin": "https://maps.app.goo.gl/BeFJFkky7v9vYDSC6",
+      "lat": 8.4941013,
+      "lng": 123.7985302
+    },
+    {
+      "id": "ozamis-1",
+      "name": "Ozamis 1",
+      "type": "branch",
+      "locality": "Ozamiz City",
+      "province": "Misamis Occidental",
+      "address": "Gomez Street corner Burgos Street, 50th District, Ozamiz City, Misamis Occidental",
+      "phones": [
+        "09752617986"
+      ],
+      "pin": "https://maps.app.goo.gl/KRuhE8d8L2fbN1LK9",
+      "lat": 8.1500012,
+      "lng": 123.8503309
+    },
+    {
+      "id": "ozamis-2",
+      "name": "Ozamis 2",
+      "type": "branch",
+      "locality": "Ozamiz City",
+      "province": "Misamis Occidental",
+      "address": "Purok 6, Barangay Gango, Ozamiz City, Misamis Occidental",
+      "phones": [
+        "09854513788"
+      ],
+      "pin": "https://maps.app.goo.gl/QxK4DDM4BTyqgxwt9",
+      "lat": 8.1788904,
+      "lng": 123.8617265
+    },
+    {
+      "id": "ozamis-3",
+      "name": "Ozamis 3",
+      "type": "branch",
+      "locality": "Ozamiz City",
+      "province": "Misamis Occidental",
+      "address": "Purok 2, Barangay Lam-an, Ozamiz City, Misamis Occidental",
+      "phones": [
+        "09071921164"
+      ],
+      "pin": "https://maps.app.goo.gl/ZuPU4SfqB4jBLpR79",
+      "lat": 8.1484284,
+      "lng": 123.8390024
+    },
+    {
+      "id": "pagadian-1",
+      "name": "Pagadian 1",
+      "type": "branch",
+      "locality": "Pagadian City",
+      "province": "Zamboanga del Sur",
+      "address": "Elvie Eyas Building, Datoc Street, Barangay Santa Lucia, Pagadian City, Zamboanga del Sur",
+      "phones": [
+        "09534681759"
+      ],
+      "pin": "https://maps.app.goo.gl/8CKX7QpM2QwgcZYH7",
+      "lat": 7.8208407,
+      "lng": 123.4373018
+    },
+    {
+      "id": "pagadian-2",
+      "name": "Pagadian 2",
+      "type": "branch",
+      "locality": "Pagadian City",
+      "province": "Zamboanga del Sur",
+      "address": "R.M. Avenue corner F. Duterte Street, Barangay Santa Lucia, Pagadian City, Zamboanga del Sur",
+      "phones": [
+        "09364403618"
+      ],
+      "pin": "https://maps.app.goo.gl/aNZs5hAULkqZspWg8",
+      "lat": 7.8207579,
+      "lng": 123.4350396
+    },
+    {
+      "id": "pinan",
+      "name": "Piñan",
+      "type": "branch",
+      "locality": "Piñan",
+      "province": "Zamboanga del Norte",
+      "address": "Poblacion, Piñan, Zamboanga del Norte",
+      "phones": [
+        "09530915177"
+      ],
+      "pin": "https://maps.app.goo.gl/cJCvgZPbUvUX9u3ZA",
+      "lat": 8.479746,
+      "lng": 123.4501933
+    },
+    {
+      "id": "polanco",
+      "name": "Polanco",
+      "type": "branch",
+      "locality": "Polanco",
+      "province": "Zamboanga del Norte",
+      "address": "Jose Rizal Street, Barangay Poblacion North, Polanco, Zamboanga del Norte",
+      "phones": [
+        "09630422154"
+      ],
+      "pin": "https://maps.app.goo.gl/za6c37UtXDXZQat49",
+      "lat": 8.5307744,
+      "lng": 123.3638374
+    },
+    {
+      "id": "potungan",
+      "name": "Potungan",
+      "type": "branch",
+      "locality": "Dapitan City",
+      "province": "Zamboanga del Norte",
+      "address": "Berhay Building, Barangay Potungan, Dapitan City, Zamboanga del Norte",
+      "phones": [
+        "09651764031"
+      ],
+      "pin": "https://maps.app.goo.gl/CYv6QvggvPkwdK8j8",
+      "lat": 8.5413685,
+      "lng": 123.4933234
+    },
+    {
+      "id": "rizal",
+      "name": "Rizal",
+      "type": "branch",
+      "locality": "Rizal",
+      "province": "Zamboanga del Norte",
+      "address": "Macapagal Street, Poblacion, Rizal, Zamboanga del Norte",
+      "phones": [
+        "09387375635"
+      ],
+      "pin": "https://maps.app.goo.gl/Ke1jTPTY9erpmgrk8",
+      "lat": 8.524054,
+      "lng": 123.5507829
+    },
+    {
+      "id": "roxas-1",
+      "name": "Roxas 1",
+      "type": "branch",
+      "locality": "President Manuel A. Roxas",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway, Barangay Langatian, President Manuel A. Roxas, Zamboanga del Norte",
+      "phones": [
+        "09361114276"
+      ],
+      "pin": "https://maps.app.goo.gl/jwMbVRRQG3HLwECJA",
+      "lat": 8.5179356,
+      "lng": 123.2350407
+    },
+    {
+      "id": "roxas-2",
+      "name": "Roxas 2",
+      "type": "branch",
+      "locality": "President Manuel A. Roxas",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Langatian, President Manuel A. Roxas, Zamboanga del Norte",
+      "phones": [
+        "09264058164"
+      ]
+    },
+    {
+      "id": "salug",
+      "name": "Salug",
+      "type": "branch",
+      "locality": "Salug",
+      "province": "Zamboanga del Norte",
+      "address": "Manuel Roxas Street, Poblacion, Salug, Zamboanga del Norte",
+      "phones": [
+        "09067128954"
+      ],
+      "pin": "https://maps.app.goo.gl/m26qDYGKH5VMEpHLA",
+      "lat": 8.1071766,
+      "lng": 122.7537799
+    },
+    {
+      "id": "sapang-dalaga",
+      "name": "Sapang Dalaga",
+      "type": "branch",
+      "locality": "Sapang Dalaga",
+      "province": "Misamis Occidental",
+      "address": "Purok Rosal, Poblacion, Sapang Dalaga, Misamis Occidental",
+      "phones": [
+        "09483772609"
+      ],
+      "pin": "https://maps.app.goo.gl/mexbYYCNS9PS9Qy59",
+      "lat": 8.5398111,
+      "lng": 123.564873
+    },
+    {
+      "id": "sergio-osmena",
+      "name": "Sergio Osmeña",
+      "type": "branch",
+      "locality": "Sergio Osmeña Sr.",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Poblacion Alto, Sergio Osmeña Sr., Zamboanga del Norte",
+      "phones": [
+        "09977361202"
+      ],
+      "pin": "https://maps.app.goo.gl/u7crLqNJrSo9k7mf7",
+      "lat": 8.2932094,
+      "lng": 123.5095177
+    },
+    {
+      "id": "sibutad",
+      "name": "Sibutad",
+      "type": "branch",
+      "locality": "Sibutad",
+      "province": "Zamboanga del Norte",
+      "address": "Sibutad, Zamboanga del Norte",
+      "phones": [
+        "09263529548"
+      ],
+      "pin": "https://maps.app.goo.gl/iDdz7B4zo2bunyoV8",
+      "lat": 8.6046947,
+      "lng": 123.4791412
+    },
+    {
+      "id": "sicayab",
+      "name": "Sicayab",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "National Highway, Barangay Sicayab, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09369797050"
+      ],
+      "pin": "https://maps.app.goo.gl/scKdFiYJYDMks22j6",
+      "lat": 8.6092533,
+      "lng": 123.3473911
+    },
+    {
+      "id": "sindangan",
+      "name": "Sindangan",
+      "type": "branch",
+      "locality": "Sindangan",
+      "province": "Zamboanga del Norte",
+      "address": "Rizal Street, Poblacion, Sindangan, Zamboanga del Norte",
+      "phones": [
+        "09776014190"
+      ],
+      "pin": "https://maps.app.goo.gl/toAjL45RYvQZ8dFa9",
+      "lat": 8.238217,
+      "lng": 122.9996839
+    },
+    {
+      "id": "tampilisan",
+      "name": "Tampilisan",
+      "type": "branch",
+      "locality": "Tampilisan",
+      "province": "Zamboanga del Norte",
+      "address": "Poblacion, Tampilisan, Zamboanga del Norte",
+      "phones": [
+        "09355891552"
+      ],
+      "pin": "https://maps.app.goo.gl/dsLfPEzTiw6UCP4y7",
+      "lat": 7.9736888,
+      "lng": 122.6623786
+    },
+    {
+      "id": "titay",
+      "name": "Titay",
+      "type": "branch",
+      "locality": "Titay",
+      "province": "Zamboanga Sibugay",
+      "address": "Poblacion, Titay, Zamboanga Sibugay",
+      "phones": [
+        "09263722041"
+      ],
+      "pin": "https://maps.app.goo.gl/QSEEP36GDNm6ZzsGA",
+      "lat": 7.8675062,
+      "lng": 122.5608543
+    },
+    {
+      "id": "turno",
+      "name": "Turno",
+      "type": "branch",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Turno, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09653617125"
+      ],
+      "pin": "https://maps.app.goo.gl/rAWGvUCTtSVZkbzi8",
+      "lat": 8.5791572,
+      "lng": 123.3547979
+    },
+    {
+      "id": "tangub",
+      "name": "Tangub",
+      "type": "branch",
+      "locality": "Tangub City",
+      "province": "Misamis Occidental",
+      "address": "Barangay Upper Maloro, Tangub City, Misamis Occidental",
+      "phones": [
+        "09754660025"
+      ]
+    },
+    {
+      "id": "flagship-store",
+      "name": "Flagship Store",
+      "type": "flagship",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "Gomez Street, Barangay Barra, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09367549287"
+      ],
+      "pin": "https://maps.app.goo.gl/582hP7ZdPYSE3AmQ6",
+      "lat": 8.5891361,
+      "lng": 123.3410084
+    },
+    {
+      "id": "dipolog-warehouse",
+      "name": "Dipolog Warehouse",
+      "type": "warehouse",
+      "locality": "Dipolog City",
+      "province": "Zamboanga del Norte",
+      "address": "Barangay Gulayon, Dipolog City, Zamboanga del Norte",
+      "phones": [
+        "09264052864"
+      ]
+    },
+    {
+      "id": "bacolod",
+      "name": "Bacolod",
+      "type": "branch",
+      "locality": "Bacolod",
+      "province": "Lanao del Norte",
+      "address": "Poblacion, Bacolod, Lanao del Norte",
+      "phones": [
+        "09755883175"
+      ],
+      "pin": "https://maps.app.goo.gl/Kr6MUFTzw9bKpvfW6",
+      "lat": 8.190118,
+      "lng": 124.0212556
+    },
+    {
+      "id": "balingasag",
+      "name": "Balingasag",
+      "type": "branch",
+      "locality": "Balingasag",
+      "province": "Misamis Oriental",
+      "address": "Barangay Waterfall, Balingasag, Misamis Oriental",
+      "phones": [
+        "09358410047"
+      ]
+    },
+    {
+      "id": "baroy",
+      "name": "Baroy",
+      "type": "branch",
+      "locality": "Baroy",
+      "province": "Lanao del Norte",
+      "address": "National Highway, Purok 4, Poblacion, Baroy, Lanao del Norte",
+      "phones": [
+        "09168815422"
+      ],
+      "pin": "https://maps.app.goo.gl/LfB8tBPfpdNFY7236",
+      "lat": 8.0255757,
+      "lng": 123.7847721
+    },
+    {
+      "id": "bulua",
+      "name": "Bulua",
+      "type": "branch",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Zone 3, Barangay Bulua, Cagayan de Oro City",
+      "phones": [
+        "09551409933"
+      ]
+    },
+    {
+      "id": "carmen",
+      "name": "Carmen",
+      "type": "branch",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Zone 3, V. Castro Street, Barangay Carmen, Cagayan de Oro City",
+      "phones": [
+        "09176751714",
+        "09152973166"
+      ]
+    },
+    {
+      "id": "cugman-warehouse",
+      "name": "Cugman Warehouse",
+      "type": "warehouse",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Zone 2, Talidhay, Barangay Cugman, Cagayan de Oro City",
+      "phones": [
+        "09171157522"
+      ],
+      "pin": "https://maps.app.goo.gl/N8Qdqo1UL58jKjTv5",
+      "lat": 8.4683793,
+      "lng": 124.7034989
+    },
+    {
+      "id": "hayes",
+      "name": "Hayes",
+      "type": "branch",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Hayes Street, Cogon, Barangay Nazareth, Cagayan de Oro City",
+      "phones": [
+        "09534705852"
+      ]
+    },
+    {
+      "id": "iligan",
+      "name": "Iligan",
+      "type": "branch",
+      "locality": "Iligan City",
+      "province": "Lanao del Norte",
+      "address": "F.B. Laya Street, Barangay Pala-o, Iligan City",
+      "phones": [
+        "09934500375"
+      ],
+      "pin": "https://maps.app.goo.gl/ezMmEgCJYB7QwCr76",
+      "lat": 8.22763,
+      "lng": 124.2439955
+    },
+    {
+      "id": "jasaan",
+      "name": "Jasaan",
+      "type": "branch",
+      "locality": "Jasaan",
+      "province": "Misamis Oriental",
+      "address": "Barangay Lower Jasaan, Jasaan, Misamis Oriental",
+      "phones": [
+        "09075000478"
+      ],
+      "pin": "https://maps.app.goo.gl/Fvw3WaUBWhf1A6ur6",
+      "lat": 8.6519973,
+      "lng": 124.7532518
+    },
+    {
+      "id": "linamon",
+      "name": "Linamon",
+      "type": "branch",
+      "locality": "Linamon",
+      "province": "Lanao del Norte",
+      "address": "Purok 4, Linamon, Lanao del Norte",
+      "phones": [
+        "09098756376"
+      ]
+    },
+    {
+      "id": "lugait",
+      "name": "Lugait",
+      "type": "branch",
+      "locality": "Lugait",
+      "province": "Misamis Oriental",
+      "address": "Poblacion, Lugait, Misamis Oriental",
+      "phones": [
+        "09058848871"
+      ],
+      "pin": "https://maps.app.goo.gl/q22Pfin8xeaCgH4g6",
+      "lat": 8.3411032,
+      "lng": 124.2603684
+    },
+    {
+      "id": "maigo",
+      "name": "Maigo",
+      "type": "branch",
+      "locality": "Maigo",
+      "province": "Lanao del Norte",
+      "address": "Purok 1, Maigo, Lanao del Norte",
+      "phones": [
+        "09976108267"
+      ]
+    },
+    {
+      "id": "malaybalay",
+      "name": "Malaybalay",
+      "type": "branch",
+      "locality": "Malaybalay City",
+      "province": "Bukidnon",
+      "address": "Market Site, Barangay 9 (Poblacion), Malaybalay City, Bukidnon",
+      "phones": [
+        "09362264436"
+      ]
+    },
+    {
+      "id": "manolo",
+      "name": "Manolo",
+      "type": "branch",
+      "locality": "Manolo Fortich",
+      "province": "Bukidnon",
+      "address": "Zone 1, Barangay Tankulan, Manolo Fortich, Bukidnon",
+      "phones": [
+        "09155444611"
+      ],
+      "pin": "https://maps.app.goo.gl/DyqXJsNDpnheKiaf8",
+      "lat": 8.3659903,
+      "lng": 124.8657298
+    },
+    {
+      "id": "maranding",
+      "name": "Maranding",
+      "type": "branch",
+      "locality": "Lala",
+      "province": "Lanao del Norte",
+      "address": "Purok Bulayong, Barangay Maranding, Lala, Lanao del Norte",
+      "phones": [
+        "09262550154"
+      ],
+      "pin": "https://maps.app.goo.gl/HsLUwbNT8V6yogEg6",
+      "lat": 7.9228646,
+      "lng": 123.7735307
+    },
+    {
+      "id": "opol",
+      "name": "Opol",
+      "type": "branch",
+      "locality": "Opol",
+      "province": "Misamis Oriental",
+      "address": "Zone 1, Poblacion, Opol, Misamis Oriental",
+      "phones": [
+        "09667650047"
+      ],
+      "pin": "https://maps.app.goo.gl/UQDmnBAyaNTK9EWG7S"
+    },
+    {
+      "id": "osmena",
+      "name": "Osmeña",
+      "type": "branch",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Osmeña Street, Cagayan de Oro City",
+      "phones": [
+        "09771086398"
+      ],
+      "pin": "https://maps.app.goo.gl/G4YirmomxZxQazpUA",
+      "lat": 8.4782577,
+      "lng": 124.6525267
+    },
+    {
+      "id": "puerto",
+      "name": "Puerto",
+      "type": "branch",
+      "locality": "Cagayan de Oro City",
+      "province": "Misamis Oriental",
+      "address": "Purok 5, Barangay Puerto, Cagayan de Oro City",
+      "phones": [
+        "09989474164"
+      ]
+    },
+    {
+      "id": "tubod",
+      "name": "Tubod",
+      "type": "branch",
+      "locality": "Tubod",
+      "province": "Lanao del Norte",
+      "address": "Munaque Building, Purok 6A, TCES, Quezon Avenue, Poblacion, Tubod, Lanao del Norte",
+      "phones": [
+        "09308281517"
+      ],
+      "pin": "https://maps.app.goo.gl/DUXs7mqc5gvjgV5JA",
+      "lat": 8.0492229,
+      "lng": 123.7949746
+    },
+    {
+      "id": "valencia-1",
+      "name": "Valencia 1",
+      "type": "branch",
+      "locality": "Valencia City",
+      "province": "Bukidnon",
+      "address": "Fortich Street, Poblacion, Valencia City, Bukidnon",
+      "phones": [
+        "09454430264"
+      ]
+    },
+    {
+      "id": "valencia-2",
+      "name": "Valencia 2",
+      "type": "branch",
+      "locality": "Valencia City",
+      "province": "Bukidnon",
+      "address": "416 Laviña Avenue, Poblacion, Valencia City, Bukidnon",
+      "phones": [
+        "09155425837"
+      ]
+    },
+    {
+      "id": "digos-1",
+      "name": "Digos 1",
+      "type": "branch",
+      "locality": "Digos City",
+      "province": "Davao del Sur",
+      "address": "Magsaysay Street, Zone 3, Digos City, Davao del Sur",
+      "phones": [
+        "09993476002"
+      ]
+    },
+    {
+      "id": "digos-2",
+      "name": "Digos 2",
+      "type": "branch",
+      "locality": "Digos City",
+      "province": "Davao del Sur",
+      "address": "Katipunan Street, Zone 3, Digos City, Davao del Sur",
+      "phones": [
+        "09103006978"
+      ]
+    },
+    {
+      "id": "kidapawan",
+      "name": "Kidapawan",
+      "type": "branch",
+      "locality": "Kidapawan City",
+      "province": "Cotabato",
+      "address": "Red Sons Building, Dayao Street, Poblacion, Kidapawan City, Cotabato",
+      "phones": [
+        "09513796243"
+      ]
+    },
+    {
+      "id": "malakas",
+      "name": "Malakas",
+      "type": "branch",
+      "locality": "General Santos City",
+      "province": "South Cotabato",
+      "address": "Aparente Street, Purok Malakas, Barangay San Isidro, General Santos City",
+      "phones": [
+        "09708888355"
+      ]
+    },
+    {
+      "id": "malita-1",
+      "name": "Malita 1",
+      "type": "branch",
+      "locality": "Malita",
+      "province": "Davao Occidental",
+      "address": "Poblacion, Malita, Davao Occidental",
+      "phones": [
+        "09702790803"
+      ]
+    },
+    {
+      "id": "malita-2",
+      "name": "Malita 2",
+      "type": "branch",
+      "locality": "Malita",
+      "province": "Davao Occidental",
+      "address": "Poblacion, Malita, Davao Occidental",
+      "phones": [
+        "09702790803"
+      ]
+    },
+    {
+      "id": "mansanitas",
+      "name": "Mansanitas",
+      "type": "branch",
+      "locality": "General Santos City",
+      "province": "South Cotabato",
+      "address": "Arafat Radi Building, Mansanitas Street, Barangay Dadiangas South, General Santos City",
+      "phones": [
+        "09122767221"
+      ]
+    },
+    {
+      "id": "marvel",
+      "name": "Marvel",
+      "type": "branch",
+      "locality": "Koronadal City",
+      "province": "South Cotabato",
+      "address": "Sergio Osmeña Street, Barangay Zone I, Koronadal City, South Cotabato",
+      "phones": [
+        "09465952184"
+      ]
+    },
+    {
+      "id": "polomolok",
+      "name": "Polomolok",
+      "type": "branch",
+      "locality": "Polomolok",
+      "province": "South Cotabato",
+      "address": "Bayan Street, Poblacion, Polomolok, South Cotabato",
+      "phones": [
+        "09268968526"
+      ],
+      "pin": "https://maps.app.goo.gl/8uZqoVa3AV1itB1z8",
+      "lat": 6.22033,
+      "lng": 125.0643625
+    },
+    {
+      "id": "sta-maria",
+      "name": "Sta. Maria",
+      "type": "branch",
+      "locality": "Santa Maria",
+      "province": "Davao Occidental",
+      "address": "Poblacion, Santa Maria, Davao Occidental",
+      "phones": [
+        "09979621616"
+      ]
+    },
+    {
+      "id": "surallah",
+      "name": "Surallah",
+      "type": "branch",
+      "locality": "Surallah",
+      "province": "South Cotabato",
+      "address": "T. Claudio Street, Zone 1, Barangay Libertad, Surallah, South Cotabato",
+      "phones": [
+        "09703935009"
+      ]
+    },
+    {
+      "id": "tagum-1",
+      "name": "Tagum 1",
+      "type": "branch",
+      "locality": "Tagum City",
+      "province": "Davao del Norte",
+      "address": "Cacayorin Building, Circumferential Road, Barangay Magugpo West, Tagum City, Davao del Norte",
+      "phones": [
+        "09558030901"
+      ]
+    },
+    {
+      "id": "tagum-2",
+      "name": "Tagum 2",
+      "type": "branch",
+      "locality": "Tagum City",
+      "province": "Davao del Norte",
+      "address": "Marman Realty Building, Purok Ilocandia, Barangay Mankilam, Tagum City, Davao del Norte",
+      "phones": [
+        "09558030902"
+      ]
+    },
+    {
+      "id": "panabo",
+      "name": "Panabo",
+      "type": "branch",
+      "locality": "Panabo City",
+      "province": "Davao del Norte",
+      "address": "Magsaysay Street, Purok Atis, Barangay Santo Niño, Panabo City, Davao del Norte",
+      "phones": [
+        "09709813469"
+      ]
+    }
+  ]
+}

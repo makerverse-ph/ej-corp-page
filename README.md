@@ -63,7 +63,11 @@ Canonical URLs, Open Graph tags, JSON-LD and `sitemap.xml` already use `https://
 - Phone numbers, email, hours: header/footer are repeated in each HTML page (search and replace across files).
 - Brands: `products/index.html` (add a `<li class="brand-card" data-category="feeds|chemicals|vet|seeds">`
   and a 240×240 WebP logo in `assets/img/brands/`).
-- Branches: `branches/index.html` (card, JSON-LD `Store` entry, and the `branch-data` JSON used by the map).
+- Branches: edit `data/branches.json`, then run `python3 scripts/build_branches.py`. It regenerates the
+  branch directory, map pins, JSON-LD `Store` entries, homepage summary, contact dropdown, footer links and
+  store counts. Each location has `name`, `type` (`head-office`, `flagship`, `branch` or `warehouse`),
+  `locality`, `province`, `address`, `phones`, and optionally `pin` (Google Maps link) with `lat`/`lng`
+  (map pin; without them the location is listed but not on the map). `data/` and `scripts/` are not deployed.
 - Update `<lastmod>` in `sitemap.xml` after content changes.
 
 The contact form opens the visitor's email app addressed to `hq@ejagrivet.com` (no server needed).

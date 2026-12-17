@@ -82,6 +82,11 @@
         c.classList.toggle("is-hidden", !ok);
         if (ok) n++;
       });
+      document.querySelectorAll(".branch-group").forEach(function (g) {
+        g.classList.toggle("is-hidden", !g.querySelector(".branch-card:not(.is-hidden)"));
+      });
+      var empty = document.getElementById("branch-empty");
+      if (empty) empty.hidden = n !== 0;
       if (status) status.textContent = "Showing " + n + " of " + branchCards.length + " locations";
     });
   }
@@ -102,6 +107,7 @@
       var p = document.createElement("div");
       var h = document.createElement("strong"); h.textContent = b.name; p.appendChild(h);
       var a = document.createElement("div"); a.textContent = b.address; p.appendChild(a);
+      if (b.id) { var l = document.createElement("a"); l.href = "#" + b.id; l.textContent = "Phone and directions"; p.appendChild(l); }
       m.bindPopup(p);
       bounds.push([b.lat, b.lng]);
     });
