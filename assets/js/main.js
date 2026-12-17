@@ -69,6 +69,15 @@
     applyFilter(valid ? initial : "all", false);
   }
 
+  // Facebook Page Plugin: size to its container (Meta allows 180-500px wide)
+  var fb = document.getElementById("fb-page");
+  if (fb) {
+    var w = Math.max(180, Math.min(500, Math.floor(fb.parentNode.clientWidth)));
+    fb.width = w;
+    fb.src = "https://www.facebook.com/plugins/page.php?href=" + encodeURIComponent(fb.dataset.page) +
+      "&tabs=timeline&width=" + w + "&height=640&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=false";
+  }
+
   // Branches: search filter
   var search = document.getElementById("branch-search");
   if (search) {

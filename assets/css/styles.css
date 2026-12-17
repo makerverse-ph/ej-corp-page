@@ -411,3 +411,14 @@ p { margin: 0 0 1em; }
   .topbar ul:last-child { display: none; }
   .hero-badge { bottom: auto; top: 1rem; left: 1rem; padding: .6rem .85rem; }
 }
+
+/* Facebook page feed */
+.fb-wrap { display: grid; grid-template-columns: 1fr minmax(280px, 500px); gap: 2.5rem; align-items: start; }
+@media (max-width: 900px) { .fb-wrap { grid-template-columns: 1fr; } }
+.fb-wrap .section-head { margin-bottom: 0; }
+.fb-wrap .btn svg { width: 18px; height: 18px; }
+.fb-embed { width: 100%; max-width: 500px; min-height: 200px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #fff; box-shadow: var(--shadow-sm); }
+.fb-embed iframe { display: block; max-width: 100%; }
+.fb-fallback { padding: 2rem; text-align: center; }
+.footer-social a { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; }
+.footer-social svg { width: 18px; height: 18px; }
