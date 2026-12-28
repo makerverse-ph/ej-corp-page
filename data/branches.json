@@ -1159,6 +1159,17 @@
       "phones": [
         "09709813469"
       ]
+    },
+    {
+      "id": "kapalong",
+      "name": "Kapalong",
+      "type": "branch",
+      "locality": "Kapalong",
+      "province": "Davao del Norte",
+      "address": "Purok 10, Barangay Maniki, Kapalong, Davao del Norte",
+      "phones": [
+        "09460389837"
+      ]
     }
   ]
 }
