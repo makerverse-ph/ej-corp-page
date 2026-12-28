@@ -158,8 +158,10 @@ def main():
     # Homepage summary
     p = ROOT / "index.html"
     t = p.read_text(encoding="utf-8")
+    # Count only stores (not the head office or warehouses) so the tiles add up to n_stores.
+    counts = {pr: sum(1 for l in stores if l["province"] == pr) for pr in provinces}
     tiles = "".join(f'<li><a class="card province-card" href="branches/#{slug(pr)}"><strong>{e(pr)}</strong>'
-                    f'<span>{sum(1 for l in in_prov(pr) if l["type"] != "warehouse")} stores</span></a></li>'
+                    f'<span>{counts[pr]} {"store" if counts[pr] == 1 else "stores"}</span></a></li>'
                     for pr in provinces)
     t = replace_marked(t, "summary", f'\n    <div class="loc-summary">{card(head, "h3", True, True)}'
                        f'<ul class="province-grid reveal">{tiles}</ul></div>\n    ', p)
